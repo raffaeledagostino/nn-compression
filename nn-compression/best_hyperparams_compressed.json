@@ -1,0 +1,7 @@
+{
+    "n_units_l0": 32,
+    "n_units_l1": 32,
+    "n_units_l2": 32,
+    "learning_rate": 0.0030969593533561697,
+    "batch_size": 512
+}
